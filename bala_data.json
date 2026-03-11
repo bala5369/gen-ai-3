@@ -1,0 +1,22 @@
+{
+  "Name": "bala vardhan",
+  "Age": 21,
+  "City": "Kadapa",
+  "Hobbies": [
+    "reading",
+    "playing",
+    "sleep"
+  ],
+  "Address": {
+    "Door.no.": -57,
+    "Street": "Nr.palli",
+    "Pincode": 516215,
+    "State": "Andhra Pradesh"
+  },
+  "Marks": [
+    85,
+    95,
+    90,
+    null
+  ]
+}
